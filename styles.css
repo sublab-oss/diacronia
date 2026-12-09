@@ -40,3 +40,19 @@
 .site-header nav .revision-button,.catalog-item .revision-button{display:inline-flex;align-items:center;justify-content:center;background:var(--red);color:#fff;padding:10px 14px;text-align:center;line-height:1.25}
 .site-header nav .revision-button:hover,.catalog-item .revision-button:hover{background:var(--ink);color:white}
 @media(min-width:1051px) and (max-width:1450px){.site-header nav{gap:12px}.site-header nav .revision-button{max-width:155px}.site-header{padding-inline:3%}}
+
+
+/* Diacronía · Repositorio por categorías */
+.product-nav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 35px;padding:0}
+.product-nav a{display:inline-flex;align-items:center;padding:12px 17px;color:var(--ink);border:1px solid #cfcfcf;background:#fff;font-weight:800;text-decoration:none;font-size:12px;transition:background .2s,color .2s}
+.product-nav a:hover,.product-nav a:focus-visible{background:var(--ink);color:#fff}
+.product-group{scroll-margin-top:105px;margin:36px 0 58px}
+.product-group+.product-group{padding-top:32px;border-top:1px solid #dedede}
+.product-group-header{margin-bottom:24px}
+.product-group-header>span{font-size:11px;color:var(--red);letter-spacing:.17em;font-weight:800}
+.product-group-header h3{font-size:clamp(32px,4vw,54px);letter-spacing:-.045em;line-height:1.12;margin:8px 0}
+.product-group-header h3 span{color:var(--red)}
+.product-group-header p{font-size:14px;color:#606060;margin:0}
+.normative-feature{border-top:3px solid var(--red)}
+.product-availability{display:block;font-size:11px;line-height:1.5;color:#777;margin-top:13px}
+@media(max-width:650px){.product-nav{display:grid;grid-template-columns:1fr}.product-nav a{width:100%}.product-group{scroll-margin-top:75px}}
